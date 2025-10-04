@@ -6,8 +6,33 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body{
+background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('./619306-bg-full-netflix-grid-v2.desktop-BlCG2KfU.webp') no-repeat center center;
+  background-size: cover;
+} 
+
+ .movies{
+  height: 75vh;
+  overflow: scroll;
+  color:rgba(23, 255, 35, 1);
+}
+.movies a{
+  text-decoration: none;
+
+}
+.movies a:hover{
+  color:rgba(23, 255, 35, 1);
+
+}
+
